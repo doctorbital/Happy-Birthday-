@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff4f9a">
+<title>Happy Birthday My Love Eman ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Poppins,sans-serif;
+  background:linear-gradient(135deg,#fff0f7,#ffe0ef 45%,#fff7fb);
+  color:#4b1932;overflow-x:hidden;
+}
+nav{
+  position:fixed;top:0;left:0;width:100%;z-index:1000;
+  display:flex;justify-content:center;gap:8px;flex-wrap:wrap;
+  padding:12px;background:rgba(255,255,255,.78);
+  backdrop-filter:blur(12px);box-shadow:0 3px 20px #d84d8b25;
+}
+nav button,.btn{
+  border:0;background:linear-gradient(135deg,#ff4f9a,#e91e73);
+  color:#fff;padding:11px 18px;border-radius:30px;
+  font-weight:600;cursor:pointer;box-shadow:0 7px 18px #e91e7350;
+  transition:.25s;
+}
+nav button:hover,.btn:hover{transform:translateY(-3px) scale(1.03)}
+section{
+  min-height:100vh;padding:100px 20px 60px;
+  display:none;align-items:center;justify-content:center;text-align:center;
+}
+section.active{display:flex}
+.card{width:min(950px,100%);background:#ffffffd9;border:1px solid #fff;
+  border-radius:30px;padding:35px;box-shadow:0 20px 60px #c7297020;backdrop-filter:blur(10px)}
+h1,h2{font-family:"Great Vibes",cursive;color:#e91e73}
+h1{font-size:clamp(3.2rem,10vw,7rem)}
+h2{font-size:clamp(2.5rem,7vw,4.5rem)}
+.subtitle{font-size:1.05rem;margin:12px auto 25px;max-width:650px;line-height:1.8}
+.small{font-size:.9rem;color:#815268}
+.hero-heart{font-size:5rem;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.float-heart{position:fixed;bottom:-40px;animation:float 8s linear infinite;opacity:.65;z-index:-1}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-top:25px}
+.photo{
+  height:230px;border-radius:20px;overflow:hidden;background:#ffe1ef;
+  display:flex;align-items:center;justify-content:center;color:#b23c70;
+  border:3px solid #fff;box-shadow:0 10px 25px #d6297020;
+}
+.photo img{width:100%;height:100%;object-fit:cover}
+input[type=file]{margin:20px 0;padding:12px;border-radius:12px;border:2px dashed #f18ab6;width:100%;background:#fff7fb}
+.calculator{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:25px auto;max-width:700px}
+.field{display:flex;flex-direction:column;text-align:left}
+.field label{font-weight:600;margin-bottom:7px}
+.field input{padding:15px;border:2px solid #ffc1da;border-radius:15px;outline:none;font-size:1rem}
+.field input:focus{border-color:#e91e73}
+.result{display:none;margin-top:25px;padding:30px;border-radius:25px;background:linear-gradient(135deg,#fff0f7,#ffd2e6)}
+.result.show{display:block;animation:pop .7s ease}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.percent{font-size:4rem;font-weight:700;color:#e91e73}
+.flowers{font-size:3rem;line-height:1.7;animation:sway 2s infinite alternate}
+@keyframes sway{to{transform:rotate(2deg) scale(1.03)}}
+.message{font-size:1.15rem;line-height:2;text-align:center}
+.letter{margin-top:25px;text-align:left;background:#fff7fb;padding:28px;border-radius:22px;border-left:5px solid #e91e73;line-height:2}
+.music-box{margin-top:25px;padding:20px;border-radius:20px;background:#fff0f7}
+audio{width:100%;margin:12px 0}
+footer{padding:25px;text-align:center;color:#8b4965}
+#fireworks{position:fixed;inset:0;pointer-events:none;z-index:999;display:none}
+.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#ff4f9a;animation:boom 1.5s ease-out forwards}
+@keyframes boom{0%{transform:translate(0,0);opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
+@media(max-width:650px){
+  .calculator{grid-template-columns:1fr}
+  nav{gap:5px;padding:8px}
+  nav button{padding:8px 12px;font-size:.78rem}
+  .card{padding:25px 18px}
+}
+
+/* PREMIUM ROMANTIC LAYER */
+.envelope-wrap{margin:28px auto 10px;width:220px;height:155px;perspective:800px;cursor:pointer}
+.envelope{position:relative;width:100%;height:100%;background:#ff5a9f;border-radius:12px;box-shadow:0 18px 35px #b817602f;transform-style:preserve-3d;transition:transform .8s}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#ff78b0,#e91e73);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:12px}
+.flap{position:absolute;left:0;top:0;width:100%;height:90px;background:#ff8abb;clip-path:polygon(0 0,100% 0,50% 75%);transform-origin:top;transition:transform .8s;z-index:3;border-radius:12px 12px 0 0}
+.letter-paper{position:absolute;z-index:2;left:12%;top:13%;width:76%;height:74%;background:#fff;display:flex;align-items:center;justify-content:center;border-radius:7px;color:#e91e73;font-family:"Great Vibes",cursive;font-size:1.7rem;transition:.8s}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope.open .letter-paper{transform:translateY(-85px);z-index:4}
+.typewriter{min-height:80px;font-size:1.35rem;line-height:1.8}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
+.timebox{background:#fff;border-radius:18px;padding:13px 18px;min-width:80px;box-shadow:0 8px 20px #d62c7218}
+.timebox b{display:block;font-size:1.6rem;color:#e91e73}
+.slideshow{position:relative;height:340px;overflow:hidden;border-radius:25px;margin:25px auto;max-width:700px;background:#ffe4ef}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.dots{margin-top:10px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#f5a5c7;margin:4px;cursor:pointer}
+.dot.active{background:#e91e73}
+.rose{position:fixed;top:-50px;z-index:2;pointer-events:none;animation:fall 8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+.sparkle{position:fixed;pointer-events:none;color:#fff;z-index:3;animation:twinkle 1.3s forwards}
+@keyframes twinkle{0%{transform:scale(.2);opacity:0}40%{opacity:1}100%{transform:scale(1.8);opacity:0}}
+#musicToggle{position:fixed;right:15px;bottom:15px;z-index:1001;border:0;border-radius:50%;width:52px;height:52px;background:#e91e73;color:#fff;font-size:20px;box-shadow:0 8px 25px #e91e7355;cursor:pointer}
+.confetti{position:fixed;top:-20px;width:8px;height:14px;z-index:1002;animation:confettiFall 3s linear forwards}
+@keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg)}}
+
+</head>
+<body>
+
+<nav>
+  <button onclick="showPage('home')">🏠 Home</button>
+  <button onclick="showPage('birthday')">🎂 Birthday</button>
+  <button onclick="showPage('photos')">📸 Photos</button>
+  <button onclick="showPage('love')">💖 Love Calculator</button>
+  <button onclick="showPage('letter')">💌 My Message</button>
+</nav>
+
+<div id="fireworks"></div>
+
+<section id="home" class="active">
+  <div class="card">
+    <div class="hero-heart">💗</div>
+    <p class="small">A little surprise made especially for you</p>
+    <h1>Surprise for You</h1>
+    <p class="subtitle">Eman, there is something beautiful waiting for you inside... ✨</p>
+    <div class="typewriter" id="typing"></div>
+    <div class="countdown" id="countdown">
+      <div class="timebox"><b id="days">00</b>Days</div>
+      <div class="timebox"><b id="hours">00</b>Hours</div>
+      <div class="timebox"><b id="mins">00</b>Minutes</div>
+      <div class="timebox"><b id="secs">00</b>Seconds</div>
+    </div>
+    <div class="envelope-wrap" onclick="openEnvelope()">
+      <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="letter-paper">For Eman ❤️</div>
+      </div>
+    </div>
+    <button class="btn" onclick="openSurprise()">💝 Open My Surprise</button>
+    <div class="music-box">
+      <b>🎵 Your Favorite Song</b>
+      <p class="small">Put your music file in the same folder as this HTML and name it <b>song.mp3</b>.</p>
+      <audio id="music" controls loop preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </div>
+  </div>
+</section>
+
+<section id="birthday">
+  <div class="card">
+    <div class="hero-heart">🎂💖</div>
+    <h1>Happy Birthday</h1>
+    <h2>My Love Eman ❤️</h2>
+    <p class="subtitle">
+      May your birthday be filled with happiness, beautiful moments,
+      endless smiles and all the love your heart deserves. 🌸
+    </p>
+    <button class="btn" onclick="showPage('photos')">📸 See Our Memories</button>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="card">
+    <h2>Our Beautiful Memories 📸</h2>
+    <p class="subtitle">Add your favorite pictures below and make this surprise even more special. ❤️</p>
+    <input type="file" id="photoInput" accept="image/*" multiple>
+    <div class="slideshow" id="slideshow">
+      <div class="slide active"><div class="photo" style="height:100%">📷 Add your photos below</div></div>
+    </div>
+    <div class="dots" id="dots"></div>
+    <div class="gallery" id="gallery">
+      <div class="photo">📷 Your Photo 1</div>
+      <div class="photo">📷 Your Photo 2</div>
+      <div class="photo">📷 Your Photo 3</div>
+    </div>
+    <br>
+    <button class="btn" onclick="showPage('love')">💘 Calculate Our Love</button>
+  </div>
+</section>
+
+<section id="love">
+  <div class="card">
+    <h2>Our Love Calculator 💖</h2>
+    <p class="subtitle">Let's see how much love is written in our destiny... ✨</p>
+    <div class="calculator">
+      <div class="field">
+        <label>👩 Your Name</label>
+        <input id="yourName" type="text" placeholder="Enter your name">
+      </div>
+      <div class="field">
+        <label>👨 Your Husband Name</label>
+        <input id="husbandName" type="text" placeholder="Enter his name">
+      </div>
+    </div>
+    <button class="btn" onclick="calculateLove()">💗 Calculate Love</button>
+    <div id="loveResult" class="result">
+      <div class="flowers">🌸 🌹 🌷 💐 🌺 🌸<br>🌹 🌷 💖 🌷 🌹<br>🌸 💐 🌺 💐 🌸</div>
+      <div class="percent">100% ❤️</div>
+      <h2>Perfect Love!</h2>
+      <p>Some hearts are simply meant to belong together. 💕</p>
+      <div class="flowers">🎆 ✨ 🎇 ✨ 🎆</div>
+    </div>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="card">
+    <h2>For My Love Eman 💌</h2>
+    <div class="letter">
+      <p>My dearest Eman, ❤️</p>
+      <p>
+        On your special day, I just want you to know how precious you are to me.
+        Your smile makes ordinary moments beautiful, and your presence makes
+        life feel a little more magical.
+      </p>
+      <p>
+        May Allah bless you with happiness, success, peace and countless beautiful
+        moments. May every dream in your heart come true. 🌸
+      </p>
+      <p>
+        Happy Birthday, my love. 🎂❤️<br>
+        You are not just a part of my life — you are one of my favorite reasons
+        to smile.
+      </p>
+      <p style="text-align:center;font-size:1.5rem">Forever & Always ❤️</p>
+    </div>
+    <br>
+    <button class="btn" onclick="showPage('home')">💗 Back to Surprise</button>
+  </div>
+</section>
+
+<footer>Made with ❤️ especially for Eman</footer>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function startMusic(){
+  const music=document.getElementById('music');
+  music.play().catch(()=>{});
+}
+
+document.getElementById('photoInput').addEventListener('change',function(e){
+  const gallery=document.getElementById('gallery');
+  gallery.innerHTML='';
+  [...e.target.files].forEach(file=>{
+    const reader=new FileReader();
+    reader.onload=function(ev){
+      const div=document.createElement('div');
+      div.className='photo';
+      div.innerHTML='<img src="'+ev.target.result+'" alt="Memory">';
+      gallery.appendChild(div);
+    };
+    reader.readAsDataURL(file);
+  });
+});
+
+function normalize(s){
+  return s.trim().toLowerCase().replace(/\s+/g,'');
+}
+
+function calculateLove(){
+  const a=normalize(document.getElementById('yourName').value);
+  const b=normalize(document.getElementById('husbandName').value);
+  const result=document.getElementById('loveResult');
+
+  // Special requested combination: E + B = 100%
+  if((a==='e' && b==='b') || (a==='b' && b==='e')){
+    result.classList.add('show');
+    launchFireworks();
+    return;
+  }
+
+  if(!a || !b){
+    alert('Please enter both names first ❤️');
+    return;
+  }
+
+  // Fun decorative calculation for other names
+  let hash=0;
+  const text=a+b;
+  for(let i=0;i<text.length;i++) hash=(hash+text.charCodeAt(i)*(i+1))%101;
+  const score=Math.max(60,hash);
+
+  result.innerHTML=`
+    <div class="flowers">🌸 💐 🌷 🌹 🌸</div>
+    <div class="percent">${score}% ❤️</div>
+    <h2>Love Match</h2>
+    <p>Your hearts have a beautiful connection! 💕</p>
+  `;
+  result.classList.add('show');
+  if(score>=90) launchFireworks();
+}
+
+function launchFireworks(){
+  const layer=document.getElementById('fireworks');
+  layer.innerHTML='';
+  layer.style.display='block';
+  for(let burst=0;burst<9;burst++){
+    const cx=10+Math.random()*80, cy=15+Math.random()*55;
+    for(let i=0;i<35;i++){
+      const s=document.createElement('span');
+      s.className='spark';
+      s.style.left=cx+'%'; s.style.top=cy+'%';
+      const angle=Math.random()*Math.PI*2;
+      const distance=50+Math.random()*130;
+      s.style.setProperty('--x',Math.cos(angle)*distance+'px');
+      s.style.setProperty('--y',Math.sin(angle)*distance+'px');
+      s.style.animationDelay=(burst*.12)+'s';
+      layer.appendChild(s);
+    }
+  }
+  setTimeout(()=>layer.style.display='none',2500);
+}
+
+// Floating hearts
+for(let i=0;i<18;i++){
+  const h=document.createElement('div');
+  h.className='float-heart';
+  h.textContent=['❤','💗','💕','🌸'][Math.floor(Math.random()*4)];
+  h.style.left=Math.random()*100+'%';
+  h.style.animationDelay=Math.random()*8+'s';
+  h.style.fontSize=(14+Math.random()*22)+'px';
+  document.body.appendChild(h);
+}
+
+function openEnvelope(){
+  document.getElementById('envelope').classList.toggle('open');
+}
+function openSurprise(){
+  document.getElementById('envelope').classList.add('open');
+  startMusic();
+  setTimeout(()=>{showPage('birthday'); launchConfetti();},700);
+}
+const typingText="Eman ❤️ You are one of the most beautiful chapters of my life. Today is your day, and I hope this little surprise makes you smile. Happy Birthday, my love! 🌸";
+let ti=0;
+function typeWriter(){
+  const el=document.getElementById('typing');
+  if(ti<typingText.length){el.textContent+=typingText[ti++];setTimeout(typeWriter,45);}
+}
+typeWriter();
+
+function updateCountdown(){
+  // Change this date to Eman's actual next birthday if desired.
+  const now=new Date(), target=new Date(now.getFullYear(),7,9);
+  if(target<=now) target.setFullYear(now.getFullYear()+1);
+  const d=target-now;
+  document.getElementById('days').textContent=Math.floor(d/86400000).toString().padStart(2,'0');
+  document.getElementById('hours').textContent=Math.floor(d/3600000%24).toString().padStart(2,'0');
+  document.getElementById('mins').textContent=Math.floor(d/60000%60).toString().padStart(2,'0');
+  document.getElementById('secs').textContent=Math.floor(d/1000%60).toString().padStart(2,'0');
+}
+setInterval(updateCountdown,1000); updateCountdown();
+
+let slides=[],slideIndex=0;
+function makeSlides(files){
+  const ss=document.getElementById('slideshow'), dots=document.getElementById('dots');
+  ss.innerHTML=''; dots.innerHTML=''; slides=[];
+  [...files].forEach((file,i)=>{
+    const reader=new FileReader();
+    reader.onload=e=>{
+      const div=document.createElement('div'); div.className='slide'+(i===0?' active':'');
+      div.innerHTML='<img src="'+e.target.result+'" alt="Memory '+(i+1)+'">';
+      ss.appendChild(div); slides.push(div);
+      const dot=document.createElement('span'); dot.className='dot'+(i===0?' active':'');
+      dot.onclick=()=>showSlide(i); dots.appendChild(dot);
+    }; reader.readAsDataURL(file);
+  });
+}
+function showSlide(i){
+  if(!slides.length)return;
+  slideIndex=i;
+  slides.forEach((x,j)=>x.classList.toggle('active',j===i));
+  [...document.querySelectorAll('.dot')].forEach((x,j)=>x.classList.toggle('active',j===i));
+}
+setInterval(()=>{if(slides.length)showSlide((slideIndex+1)%slides.length)},3500);
+document.getElementById('photoInput').addEventListener('change',e=>makeSlides(e.target.files));
+
+function toggleMusic(){
+  const m=document.getElementById('music');
+  if(m.paused){m.play().catch(()=>{});document.getElementById('musicToggle').textContent='🔊';}
+  else{m.pause();document.getElementById('musicToggle').textContent='🎵';}
+}
+function launchConfetti(){
+  const chars=['💗','🌸','✨','💕','🎉','🌹'];
+  for(let i=0;i<70;i++){
+    const c=document.createElement('div'); c.className='confetti';
+    c.textContent=chars[Math.floor(Math.random()*chars.length)];
+    c.style.left=Math.random()*100+'%';
+    c.style.animationDelay=Math.random()*1.5+'s';
+    c.style.fontSize=(12+Math.random()*16)+'px';
+    document.body.appendChild(c); setTimeout(()=>c.remove(),4500);
+  }
+}
+setInterval(()=>{
+  if(Math.random()<.35){
+    const r=document.createElement('div'); r.className='rose'; r.textContent=['🌹','🌸','💗'][Math.floor(Math.random()*3)];
+    r.style.left=Math.random()*100+'%'; r.style.fontSize=(18+Math.random()*20)+'px';
+    document.body.appendChild(r); setTimeout(()=>r.remove(),8000);
+  }
+},500);
+
+</script>
+<button id="musicToggle" onclick="toggleMusic()" title="Music">🎵</button>
+</body>
+</html>
